@@ -1,54 +1,50 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-  <!-- Metadados do documento HTML -->
-  <head>
-    <!-- Caracteres reconhecios universalmente -->
+<!DOCTYPE html <html lang="pt-br">
+
+<head>
     <meta charset="UTF-8" />
-    <!-- Responsividade -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Carrega as folhas de estilo principais -->
-    <link rel="stylesheet" href="css/style.css" />
-    <!-- Folhas de stilo internas ou anexadas -->
-    <style>
-      body {
-        background-color: rgb(236, 236, 255);
-      }
-    </style>
-    <!-- Título desta página. Aparece na guia do navegador -->
-    <title>Cães e Gatos</title>
-  </head>
+    <link rel="stylesheet" href="css/style.css">
 
-  <!-- Parte visível da página → viewport -->
-  <body>
-    <h1>Cães e Gatos</h1>
+    <!-- Importa o componente CSS do Bootstrap da CDN (Content Delivery Network) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css">
 
-    <a href="index.html" title="Página inicial">Início</a>
-    <a href="contacts.html" title="Faça Contato">Contatos</a>
-    <a href="about.html" title="Sobre agente">Sobre</a>
+    <!-- Importa os ícones do Bootstrap da CDN -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
 
-    <h2>Para que serve</h2>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum minus
-      voluptatibus blanditiis. Magnam illo, consectetur alias ducimus, quas
-      sint, laboriosam vero deserunt quis cupiditate consequuntur fugit. Magnam
-      iusto earum minus?
-    </p>
-    <p>
-      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Suscipit eum
-      placeat excepturi, nisi quidem repellendus distinctio quasi repudiandae
-      minus voluptatem fuga! Corporis totam eos delectus quae aspernatur minus
-      distinctio iure.
-    </p>
-    <img src="img/gramado.png" alt="Cão e Gato no Gramado" width="400" />
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Error
-      reprehenderit, quam necessitatibus optio debitis, quidem dolores soluta
-      voluptates sapiente nobis facere totam, reiciendis distinctio. Suscipit
-      doloribus non dicta asperiores delectus.
-    </p>
+    <title>FrontEXP</title>
+</head>
 
-    <hr />
+<body>
+    <!-- div#wrap "abraça" todo o conteúdo para aplicar efeitos -->
+    <div id="wrap">
+        <!-- Cabeçalho da página -->
+        <header>
+            <!-- Nome / Logotipo do site -->
+            <h1>Front<i class="bi bi-flask"></i>EXP</h1>
 
-    &copy; 2025 Joca da Silva
-  </body>
+            <!-- Menu de navegação principal -->
+            <nav>
+                <a href="index.html"><i class="bi bi-house-fill"></i> Início</a>
+                <a href="contacts.html"><i class="bi bi-chat-left-dots-fill"></i> Contatos</a>
+                <a href="about.html"><i class="bi bi-info-circle-fill"></i> Sobre</a>
+            </nav>
+        </header>
+
+        <!-- Conteúdo principal da página -->
+        <main>
+            <h2>Título desta Página</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Expedita cum fuga quidem itaque error corrupti
+                sequi velit, voluptatem vero molestiae veritatis eos ad ex maxime iste illum atque repellat sint.</p>
+        </main>
+
+        <!-- Rodapé da página -->
+        <footer>&copy; 2025 Joca da Silva</footer>
+    </div>
+
+    <!-- Importa o componente JavaScript do Bootstrap da CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
 </html>
